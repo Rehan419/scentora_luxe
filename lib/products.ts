@@ -1,0 +1,103 @@
+import type { Product } from "./cart-context"
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "Royal Oud",
+    price: 299,
+    image: "/luxury-perfume-bottle-signature-gold-elegant.jpg",
+    description: "A sophisticated blend of rare oud wood and amber, crafted for royalty",
+    collection: "Signature Collection",
+    size: "100ml",
+  },
+  {
+    id: 2,
+    name: "Velvet Rose",
+    price: 249,
+    image: "/floral-perfume-bottle-luxury-elegant-flowers.jpg",
+    description: "Delicate rose petals with hints of vanilla and musk",
+    collection: "Signature Collection",
+    size: "100ml",
+  },
+  {
+    id: 3,
+    name: "Midnight Oud",
+    price: 349,
+    image: "/oud-perfume-bottle-luxury-dark-gold.jpg",
+    description: "Intense oud with spicy notes of saffron and black pepper",
+    collection: "Oud Collection",
+    size: "100ml",
+  },
+  {
+    id: 4,
+    name: "Desert Oud",
+    price: 329,
+    image: "/oud-perfume-bottle-luxury-dark-gold.jpg",
+    description: "Warm oud with sandalwood and Arabian spices",
+    collection: "Oud Collection",
+    size: "100ml",
+  },
+  {
+    id: 5,
+    name: "Garden Bloom",
+    price: 199,
+    image: "/floral-perfume-bottle-luxury-elegant-flowers.jpg",
+    description: "Fresh jasmine and orange blossom with citrus notes",
+    collection: "Floral & Fresh",
+    size: "100ml",
+  },
+  {
+    id: 6,
+    name: "Ocean Breeze",
+    price: 219,
+    image: "/floral-perfume-bottle-luxury-elegant-flowers.jpg",
+    description: "Aquatic notes with sea salt and white musk",
+    collection: "Floral & Fresh",
+    size: "100ml",
+  },
+  {
+    id: 7,
+    name: "Gold Edition",
+    price: 499,
+    image: "/limited-edition-perfume-bottle-luxury-gold-exclusi.jpg",
+    description: "Limited release with 24k gold flakes and rare ingredients",
+    collection: "Limited Edition",
+    size: "50ml",
+  },
+  {
+    id: 8,
+    name: "Diamond Essence",
+    price: 599,
+    image: "/limited-edition-perfume-bottle-luxury-gold-exclusi.jpg",
+    description: "Ultra-exclusive blend with diamond dust infusion",
+    collection: "Limited Edition",
+    size: "50ml",
+  },
+]
+
+export const collections = [
+  {
+    id: 1,
+    name: "Signature Collection",
+    description: "Our iconic fragrances that define luxury and sophistication",
+    image: "/luxury-perfume-bottle-signature-gold-elegant.jpg",
+  },
+  {
+    id: 2,
+    name: "Oud Collection",
+    description: "Rich, exotic oud blends for the distinguished connoisseur",
+    image: "/oud-perfume-bottle-luxury-dark-gold.jpg",
+  },
+  {
+    id: 3,
+    name: "Floral & Fresh",
+    description: "Delicate floral notes with a refreshing, modern twist",
+    image: "/floral-perfume-bottle-luxury-elegant-flowers.jpg",
+  },
+  {
+    id: 4,
+    name: "Limited Edition",
+    description: "Exclusive seasonal releases crafted for the elite",
+    image: "/limited-edition-perfume-bottle-luxury-gold-exclusi.jpg",
+  },
+]
